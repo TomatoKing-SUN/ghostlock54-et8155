@@ -1,0 +1,8 @@
+# local logs / build artifacts
+ghostlock-logs-*.zip
+*.log
+*.tmp
+build/
+platform-tools/
+src/*.o
+src/build-check
