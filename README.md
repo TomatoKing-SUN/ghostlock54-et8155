@@ -187,6 +187,20 @@ aarch64-linux-android30-clang \
 
 ---
 
+## Success cases
+
+Two third-party packages are archived as release assets:
+
+- **Arrizo 8 2.12.01** — temporary + Magisk-patched boot_b, with original boot
+  backup and offsets;
+- **Yaoguang Root GUI v2.0.1** — six-step GUI; its own report says it is
+  **not real-car tested**, so treat it as dry-run-verified, not confirmed.
+
+See **[SUCCESS-CASES.md](SUCCESS-CASES.md)** and the
+[`success-cases-v1.0`](https://github.com/TomatoKing-SUN/ghostlock54-et8155/releases/tag/success-cases-v1.0)
+release. These third-party assets are **not** MIT-licensed and are not authored
+by this repository.
+
 ## 安全与法律
 
 - 仅用于自有/授权车辆；
