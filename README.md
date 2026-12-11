@@ -201,6 +201,13 @@ See **[SUCCESS-CASES.md](SUCCESS-CASES.md)** and the
 release. These third-party assets are **not** MIT-licensed and are not authored
 by this repository.
 
+## Temporary-root offsets
+
+Kernel-build-specific offsets, `gl54` binaries and activation scripts for the
+three cases are documented in **[OFFSETS.md](OFFSETS.md)** and published as the
+[`offsets-v1.0`](https://github.com/TomatoKing-SUN/ghostlock54-et8155/releases/tag/offsets-v1.0)
+release. Boot images, Magisk and MT Manager are not included.
+
 ## 安全与法律
 
 - 仅用于自有/授权车辆；

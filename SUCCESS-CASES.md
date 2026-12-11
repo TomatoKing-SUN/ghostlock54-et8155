@@ -87,6 +87,56 @@ Manager, and is large (~88 MB).
 
 ---
 
+## 3. Ruihu9 (瑞虎9) Root PS v1.0
+
+- Unit: 瑞虎9 / DesaySV `g7ph_t18p` / SA8155P / Android 11
+- Supported builds: 01.06 / 01.07 / 01.08
+- Verified: **01.07 正式版真车完整验证**（`eng.ici2.20250417.180816`）
+- 01.06 / 01.08: same mechanism adapted, **not verified on a real car**
+- Technical extraction: `offsets-v1.0` (full zip **not** uploaded)
+
+Full package contains:
+
+- `启动车机Root工具.vbs` / `ChejiRoot.ps1` / `engine.ps1` — PowerShell WPF GUI
+  and 10-step engine;
+- bundled `adb`;
+- `boot_patched_06.img` / `boot_patched_07z.img` / `boot_patched_08.img`;
+- `gl54-06z` / `gl54-07z` / `gl54-08` + `gl54-activate.sh`;
+- `Magisk.apk`, `MTManager.apk`, `magiskpolicy`, `busybox`, `unlock.dex`.
+
+Method:
+
+1. connect and check build/slot;
+2. read-only safety check;
+3. push `gl54`;
+4. `leak-only`;
+5. temporary root;
+6. verify root;
+7. back up current boot;
+8. install Magisk + MT Manager (includes a DSV install-restriction bypass);
+9. write patched boot to the **active slot only**, read back and compare;
+10. emergency restore.
+
+Stated status: 01.07 temporary + permanent root verified on a real car; boot_a
+left untouched as A/B fallback.
+
+### Important gaps in this package
+
+- The docs reference `原厂boot备份\boot_orig_07z.img`, but that file is
+  **not present in the zip**. Do not flash step ⑨ unless step ⑦ has created a
+  verified backup on the device, and copy it to the PC first.
+- Only the temporary-root offsets, `gl54` binaries and activation script are
+  published in `offsets-v1.0`; the full zip (boot/Magisk/MT) is not uploaded.
+- The prebuilt `boot_patched_*.img` images are offline-patched and may lack
+  `PREINITDEVICE`; the author's own report says Magisk may report
+  `preinit dir not found` and su may not mount. Re-patch with the Magisk App
+  (BOOTMODE) or run `boot_patch.sh` on-device.
+- 01.06 / 01.08 images are **not real-car verified**.
+- The tool can bypass the DesaySV install restriction; that is a security
+  weakening and is reset on reboot.
+- Keep `boot_a` untouched; know how to restore the original boot before
+  starting.
+
 ## Common warnings
 
 - These are **device-specific** packages. Do not use on a different model,
@@ -110,6 +160,11 @@ Manager, and is large (~88 MB).
 | `Arrizo8-2.12.01-system-root.zip` | `3746707295574B8E88ED888B9580DE8381B9C43FD727640B05CA5665875F0947` |
 | `Yaoguang-Root-GUI-v2.0.1.zip` | `76AAF60BC8BF7DF3DB7832DA706692B5B2D8C6D4E1BC065DCE46499EC2AA5D69` |
 
-Download from the `success-cases-v1.0` release:
+Full packages:
 
 https://github.com/TomatoKing-SUN/ghostlock54-et8155/releases/tag/success-cases-v1.0
+
+Technical offsets/binaries:
+
+https://github.com/TomatoKing-SUN/ghostlock54-et8155/releases/tag/offsets-v1.0
+
