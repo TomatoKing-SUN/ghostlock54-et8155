@@ -93,7 +93,7 @@ Manager, and is large (~88 MB).
 - Supported builds: 01.06 / 01.07 / 01.08
 - Verified: **01.07 正式版真车完整验证**（`eng.ici2.20250417.180816`）
 - 01.06 / 01.08: same mechanism adapted, **not verified on a real car**
-- Technical extraction: `offsets-v1.0` (full zip **not** uploaded)
+- Technical extraction: `offsets-v1.1` (full zip **not** uploaded)
 
 Full package contains:
 
@@ -126,7 +126,7 @@ left untouched as A/B fallback.
   **not present in the zip**. Do not flash step ⑨ unless step ⑦ has created a
   verified backup on the device, and copy it to the PC first.
 - Only the temporary-root offsets, `gl54` binaries and activation script are
-  published in `offsets-v1.0`; the full zip (boot/Magisk/MT) is not uploaded.
+  published in `offsets-v1.1`; the full zip (boot/Magisk/MT) is not uploaded.
 - The prebuilt `boot_patched_*.img` images are offline-patched and may lack
   `PREINITDEVICE`; the author's own report says Magisk may report
   `preinit dir not found` and su may not mount. Re-patch with the Magisk App
@@ -166,5 +166,7 @@ https://github.com/TomatoKing-SUN/ghostlock54-et8155/releases/tag/success-cases-
 
 Technical offsets/binaries:
 
-https://github.com/TomatoKing-SUN/ghostlock54-et8155/releases/tag/offsets-v1.0
+https://github.com/TomatoKing-SUN/ghostlock54-et8155/releases/tag/offsets-v1.1
+
+
 

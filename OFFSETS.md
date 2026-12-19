@@ -223,8 +223,10 @@ Full packages are archived as release assets (third-party, not MIT):
 - Ruihu9 01.06/01.08 are not real-car verified.
 - Yaoguang v2.0.1 GUI is not real-car verified, although the kit claims a
   completed permanent root.
-- Arrizo8 package lacks an explicit original boot backup in the zip? Its
-  `0-先读我.txt` references one; verify before flashing.
+- Arrizo8 includes a 64 MiB original boot backup in its zip; Ruihu9's full zip
+  lacks the documented `原厂boot备份` file (and is not uploaded).
 - These are third-party research artifacts; see the repository's
   `SUCCESS-CASES.md` and `SECURITY.md`.
+
+
 

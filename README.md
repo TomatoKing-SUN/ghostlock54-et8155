@@ -205,7 +205,7 @@ by this repository.
 
 Kernel-build-specific offsets, `gl54` binaries and activation scripts for the
 three cases are documented in **[OFFSETS.md](OFFSETS.md)** and published as the
-[`offsets-v1.0`](https://github.com/TomatoKing-SUN/ghostlock54-et8155/releases/tag/offsets-v1.0)
+[`offsets-v1.1`](https://github.com/TomatoKing-SUN/ghostlock54-et8155/releases/tag/offsets-v1.1)
 release. Boot images, Magisk and MT Manager are not included.
 
 ## 安全与法律
@@ -236,3 +236,5 @@ Temporary root for Exeed ET (SA8155P, Android 11, kernel
 then daemonizes the exploit parent so the Y thread no longer busy-spins.
 `ghostlockd` keeps providing `--ctl`/`--su`. No kernel module, no partition
 flash. Authorized testing only.
+
+
